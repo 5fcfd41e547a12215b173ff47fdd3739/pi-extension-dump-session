@@ -1,0 +1,14 @@
+{
+  "name": "pi-dump",
+  "version": "0.1.0",
+  "type": "module",
+  "keywords": ["pi-package"],
+  "description": "Dump the last agent message to a text file.",
+  "peerDependencies": {
+    "@mariozechner/pi-coding-agent": "*",
+    "@mariozechner/pi-ai": "*"
+  },
+  "pi": {
+    "extensions": ["./src/dump"]
+  }
+}
